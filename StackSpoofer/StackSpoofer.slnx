@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="StackSpoofer/StackSpoofer.vcxproj" Id="0c56f04d-0277-44e0-91b3-4e5a7d9cd2ea" />
+</Solution>
